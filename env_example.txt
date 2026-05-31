@@ -1,0 +1,9 @@
+GROQ_API_KEY = ###################################
+
+
+NEO4J_URI=neo4j+ssc://7784585e.datab###########
+NEO4J_USERNAME=778######
+NEO4J_PASSWORD=tF2nn6YeY_Exlo5zzMJ5tV-ssXN###############
+NEO4J_DATABASE=778#########
+AURA_INSTANCEID=778#########
+AURA_INSTANCENAME=Free instance
